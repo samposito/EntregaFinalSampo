@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Cotización de Seguros</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</head>
+<body>
+  <h1>Cotizá tu seguro</h1>
+  <form id="formCotizador">
+    <select id="marca"></select>
+    <select id="anio"></select>
+    <input type="number" id="edad" value="30" placeholder="Tu edad">
+    <select id="cobertura">
+      <option value="basica">Básica</option>
+      <option value="completa">Completa</option>
+      <option value="premium">Premium</option>
+    </select>
+    <button type="submit">Cotizar</button>
+  </form>
+
+  <section id="resultadoCotizacion"></section>
+
+  <script src="js/cotizador.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

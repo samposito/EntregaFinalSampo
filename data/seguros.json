@@ -1,0 +1,16 @@
+[
+  {
+    "marca": "Toyota",
+    "modelos": [
+      { "año": 2021, "precioBase": 18000 },
+      { "año": 2022, "precioBase": 20000 }
+    ]
+  },
+  {
+    "marca": "Ford",
+    "modelos": [
+      { "año": 2021, "precioBase": 17000 },
+      { "año": 2022, "precioBase": 19000 }
+    ]
+  }
+]
